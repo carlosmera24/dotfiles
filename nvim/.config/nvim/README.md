@@ -775,9 +775,11 @@ Configuración de comandos definido en `map.vim`
 | ---- | ---- | ---- |
 | "[texto]"| Buscar texto preciso| `"func"` |
 | -t | para agregar extensión | `"import" -t js` |
+| -w | Buscar texto exacto | `"bind" -w` |
 | [texto] [dir] | para buscar en directorio | `"import" reosource/js` |
 | `Ctrl-k` | Agrega comillas al texto ingresado | `texto` -> `"texto"` |
 | `Ctrl-i` | Agrega comillas al texto ingresado y el tag iglob | `texto` -> `"texto" --iglob` |
+| `Ctrl-w` | Agrega comillas al texto ingresado y el tag w | `texto` -> `"texto" -w` |
 
 - `<leader>fb` Telescope buffers
 
