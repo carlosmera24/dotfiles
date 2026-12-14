@@ -769,6 +769,15 @@ Configuración de comandos definido en `map.vim`
 - `<leader>ff ` Telescope find_files
 
 - `<leader>fg` Telescope live_grep
+    [Telescope-live-grep-args](https://github.com/nvim-telescope/telescope-live-grep-args.nvim):
+
+| Use | Para | Ejemplo |
+| ---- | ---- | ---- |
+| "[texto]"| Buscar texto preciso| `"func"` |
+| -t | para agregar extensión | `"import" -t js` |
+| [texto] [dir] | para buscar en directorio | `"import" reosource/js` |
+| `Ctrl-k` | Agrega comillas al texto ingresado | `texto` -> `"texto"` |
+| `Ctrl-i` | Agrega comillas al texto ingresado y el tag iglob | `texto` -> `"texto" --iglob` |
 
 - `<leader>fb` Telescope buffers
 
@@ -801,12 +810,6 @@ Configuración de comandos definido en `map.vim`
   - `Ctrl-h` Mostrar/ocultar archivos/folder ocultos
   
   - `Ctrl-f` Cambiar vista entre file y folder
-
-- Opciones de filtro para [Telescope-live-grep-args](https://github.com/nvim-telescope/telescope-live-grep-args.nvim):
-  
-  - `"word_search" -g "path/directory/*"`
-  - `"word_search" -t file_type` Ej: `"table" -t js`
-  - `"word_search" --iglob`
 
 #### Oil Vim
 
