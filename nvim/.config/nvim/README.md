@@ -1150,6 +1150,8 @@ Cuando necesito buscar una cadena de texto en los archivos o directorio específ
 - **Selección modo V**: después de tener seleccionado una ubicación se presiona `:`automáticamente command line inicia a `:'<,'>` esto indica que aplicará para la región seleccionanda y se prosigue a definir la cadena origen y la cadena reemplazo `:'<,'>s/cadena_origen/cadena_reemplazo`
   
   > Es muy practico porque podemos seleccionar varias líeas donde queremos aplicar ese reeemplazo, auque reemplazará solo una ocurrencia por linea, es necesario modificar las ocurrencias con `/g` por ejemplo.
+  > Reemplazar indicando inicio y final de la palabra:
+  > `:'<,'>s/\<G\>/F/gc` => \< indica el inicio de una palabra, \> indica el final de una palabra
 
 - **Condicionles o modificadores:** Se agregan al final de la sentencia después de `/`
   
