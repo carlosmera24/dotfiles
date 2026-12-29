@@ -29,11 +29,18 @@ hl.monitor({
 -- DP-1
 hl.monitor({
     output   = "desc:Samsung Electric Company SAMSUNG 0x00000001",
-    mode     = "1920x1080@60",
-    position = "auto-center-up",
+    mode     = "1366x768@59.79",
+    position = "1920x0",
     scale    = "1",
 })
 
+-- HDMI LG Electronics 2D HD TV
+hl.monitor({
+    output   = "desc:LG Electronics 2D HD LG TV 0x01010101",
+    mode     = "1366x768@59.79",
+    position = "1366x0",
+    scale    = "1",
+})
 -- Monitor por default - extra
 hl.monitor({
     output   = "",
