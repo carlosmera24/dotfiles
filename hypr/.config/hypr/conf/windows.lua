@@ -97,16 +97,16 @@ hl.window_rule({
 -- MegaSync
 hl.window_rule({
     name = "megasync-space",
-    match   = { class = "MEGAsync" },
+    match   = { class = "megasync" },
     float   = true,
-    move    = { "monitor_w - 410", 41 },
-    size    = { 400, 200 },
+    move    = { "monitor_w - 410", 190 },
+    size    = { 355, 200 },
     animation   = "slide top"
 })
 
 hl.window_rule({
     name    = "megasync-settings-space",
-    match   = { class = "MEGAsync", title = "Ajustes" },
+    match   = { class = "megasync", title = "Ajustes" },
     float   = true,
     move    = { "monitor_w - 810", 41 },
     size    = { 800, 600 },
